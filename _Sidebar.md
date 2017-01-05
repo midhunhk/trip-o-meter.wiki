@@ -7,3 +7,4 @@
 
 **Help & Support**
 * [[Privacy Policy]]
+* [[Feedback]]
