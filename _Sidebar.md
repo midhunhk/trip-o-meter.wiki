@@ -4,6 +4,7 @@
 
 **Information**
 * [[Changelog]]
+* [[Codenames]]
 
 **Help & Support**
 * [[Privacy Policy]]
