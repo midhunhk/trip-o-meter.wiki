@@ -1,6 +1,6 @@
 #Lost cities of the world
 
-Below is a list of Lost Cities of the world and we would be using these as release codenames for the project. Click on each city name to learn more about these places.
+Below is a list of Lost Cities of the world and we would be using these as release codenames for the project. Click on each city name to learn more about these cities.
 
 |Lost Cities|  
 |---|
@@ -17,5 +17,18 @@ Below is a list of Lost Cities of the world and we would be using these as relea
 |[Kitezh](https://en.wikipedia.org/wiki/Kitezh)  |
 |[Leptis Magna](https://en.wikipedia.org/wiki/Leptis_Magna)  |
 |[Muziris](https://en.wikipedia.org/wiki/Muziris)  |
+|[Noreia](https://en.wikipedia.org/wiki/Noreia)|
+|[Otukan](https://en.wikipedia.org/wiki/Otukan)|
+|[Pompeii](https://en.wikipedia.org/wiki/Pompeii)|
+|[Quentovic](https://en.wikipedia.org/wiki/Quentovic)|
+|[Rungholt](https://en.wikipedia.org/wiki/Rungholt)|
+|[Sukhothai](https://en.wikipedia.org/wiki/Sukhothai_(city))|
+|[Telja](https://en.wikipedia.org/wiki/Telj%C3%A4)|
+|[Ur](https://en.wikipedia.org/wiki/Ur)|
+|[Vilcabamba](https://en.wikipedia.org/wiki/Vilcabamba,_Peru)|
+|[Washukanni](https://en.wikipedia.org/wiki/Washukanni)|
+|[Xanadu](https://en.wikipedia.org/wiki/Shangdu)|
+|[Yamatai](https://en.wikipedia.org/wiki/Yamatai)|
+|Z|
 
 **Note** Some cities have since been re-discovered.
