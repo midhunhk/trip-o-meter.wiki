@@ -1,0 +1,1 @@
+[Repo](https://github.com/midhunhk/trip-o-meter) | [Wiki Home](https://github.com/midhunhk/trip-o-meter/wiki) | [AppPage](https://midhunhk.github.io/trip-o-meter/) | [Changelog](https://github.com/midhunhk/trip-o-meter/wiki/Changelog) | [Privacy Policy](https://github.com/midhunhk/trip-o-meter/wiki/Privacy-Policy)
