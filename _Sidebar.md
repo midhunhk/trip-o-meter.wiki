@@ -8,6 +8,7 @@
 **Information**
 * [[Changelog]]
 * [[Codenames]]
+* [[Expense-Calculation]]
 
 **Help & Support**
 * [[Privacy Policy]]
