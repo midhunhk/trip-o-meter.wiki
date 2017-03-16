@@ -8,6 +8,7 @@
 **Information**
 * [Changelog](https://github.com/midhunhk/trip-o-meter/blob/master/VersionHistory.md)
 * [[Codenames]]
+* [[Releases]]
 * [[Expense-Calculation]]
 
 **Help & Support**
