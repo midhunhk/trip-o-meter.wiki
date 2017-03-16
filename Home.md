@@ -1,6 +1,6 @@
-## Trip 'O Meter
+![Title](https://github.com/midhunhk/trip-o-meter/blob/master/resources/app_title.png)
 
-<img alt="app icon" src="https://github.com/midhunhk/trip-o-meter/blob/master/resources/app_icon.png"  align="left" width="150"/>
+<img alt="app icon" src="https://github.com/midhunhk/trip-o-meter/blob/master/resources/app_icon.png"  align="left" width="140"/>
 
 Welcome to the trip-o-meter wiki!
 
