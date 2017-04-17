@@ -5,6 +5,8 @@
 Version 1.0
 Trip Fuel Amount and Cost Calculator
 
+***
+
 ## Balanjar [Mar 2017]
  - Added "Trip Expenses" feature
  - More than 180 changes committed
@@ -28,5 +30,7 @@ UI Updates
 Version 1.0
 Trip Fuel Amount and Cost Calculator
 
-Permissions : 
-READ_CONTACTS : Your contact details are required for Trip Expenses to work.
+Permissions Required:
+READ_CONTACTS - The app requires to access your contact details for Trip Expenses.
+
+***
