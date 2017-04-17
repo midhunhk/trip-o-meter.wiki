@@ -1,3 +1,3 @@
-Code for creating a Splash Screen for an Android app after some hours of research.
+Research and leanings on implementing a Splash Screen on Android are described in the below blog entry.
 
-https://gist.github.com/midhunhk/fe2be8b80e4b9af15797d805045c88b4
+http://midhunhk.github.io/dev/2017/02/28/android-app-splash-screen/
