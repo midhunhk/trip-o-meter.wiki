@@ -9,7 +9,8 @@ Trip Fuel Amount and Cost Calculator
 
 ## Balanjar [Mar 2017]
  - Added "Trip Expenses" feature
- - More than 180 changes committed
+ - More than 180 change sets committed
+ - More than 70 files created or modified
  - Available for Beta Testing
  - Supports Permission checks for Marshmallow and Up
 
