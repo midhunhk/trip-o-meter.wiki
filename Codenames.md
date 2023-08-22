@@ -29,6 +29,6 @@ Below is a list of Lost Cities of the world and we would be using these as relea
 |[Washukanni](https://en.wikipedia.org/wiki/Washukanni)|
 |[Xanadu](https://en.wikipedia.org/wiki/Shangdu)|
 |[Yamatai](https://en.wikipedia.org/wiki/Yamatai)|
-|Z|
+|[Zerzura](https://en.wikipedia.org/wiki/Zerzura)|
 
 **Note** Some cities have since been re-discovered.
