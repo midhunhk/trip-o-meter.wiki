@@ -4,10 +4,10 @@ Below is a list of Lost Cities of the world and we would be using these as relea
 
 |Lost Cities|  Description |
 |-----------|------------- |
-|[Atlantis](https://en.wikipedia.org/wiki/Atlantis)  | |
-|[Balanjar](https://en.wikipedia.org/wiki/Balanjar)|   |
-|[Camelot](https://en.wikipedia.org/wiki/Camelot)|   |
-|[Dvaraka](https://en.wikipedia.org/wiki/Dv%C4%81rak%C4%81)|   |
+|[Atlantis](https://en.wikipedia.org/wiki/Atlantis)  | Atlantis is a legendary and mythical island civilization that has captured the imagination of people for centuries. The story of Atlantis originates from the writings of the ancient Greek philosopher Plato. |
+|[Balanjar](https://en.wikipedia.org/wiki/Balanjar)| Balanjar is a historical term that refers to a medieval Turkic and Mongol state in the Central Asian region. It was located in what is now modern-day Kazakhstan and southern Russia. Balanjar was part of the larger Turkic Khaganate and played a significant role in the complex interactions and migrations of various Central Asian peoples during that era.  |
+|[Camelot](https://en.wikipedia.org/wiki/Camelot)|  Camelot is a legendary castle and court associated with the Arthurian legends and the tales of King Arthur and the Knights of the Round Table. It is a place of myth and literature rather than a historical fact. Camelot is often depicted as the splendid and noble capital of King Arthur's realm, where his knights gathered to uphold chivalry, undertake quests, and seek the Holy Grail. |
+|[Dvaraka](https://en.wikipedia.org/wiki/Dv%C4%81rak%C4%81)| Dvaraka was a prosperous and advanced city located along the western coast of present-day Gujarat, India. It was known for its grandeur, opulence, and divine association with Lord Krishna. The city is often described as having majestic palaces, gardens, temples, and well-planned streets.  |
 |[El Dorado](https://en.wikipedia.org/wiki/El_Dorado)  | |
 |[Feather Mountain](https://en.wikipedia.org/wiki/Feather_Mountain)  | |
 |[Great Zimbabwe](https://en.wikipedia.org/wiki/Great_Zimbabwe)  | |
